@@ -33,14 +33,6 @@
 
 ---
 
-## 📱 Screenshots
-
-<!-- Add your screenshots here -->
-<!-- ![Home Screen](screenshots/home.png) -->
-<!-- ![Focus Mode](screenshots/focus.png) -->
-<!-- ![Statistics](screenshots/stats.png) -->
-
----
 
 ## 🏗️ Architecture
 
@@ -155,9 +147,8 @@ dependencies:
 **Hamdy Nashat**
 
 - 📧 Email: hamdynashat125@gmail.com
-- 📸 [Instagram](https://www.instagram.com/)
-- 💬 [Telegram](https://t.me/)
-- 💼 [LinkedIn](https://www.linkedin.com/)
+- 📸 [Instagram](https://www.instagram.com/its7amdon)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hamdynashat)
 
 ---
 
